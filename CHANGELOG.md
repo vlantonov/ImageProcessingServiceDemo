@@ -7,16 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.6.2] - 2026-12-04
-
-### Changed
-
-- Bumped the Docker base image from `python:3.12-slim` to `python:3.15-slim`.
-- Relaxed dependency upper bounds to pick up newer releases: `Pillow` (`<14`),
-  and dev tooling `pytest` (`<10`), `pytest-asyncio` (`<2`), and `mypy` (`<3`).
-- Upgraded GitHub Actions `actions/checkout` (v4 → v7) and
-  `actions/setup-python` (v5 → v7) in the CI workflows.
-
 ## [2.6.1] - 2026-11-06
 
 ### Added
@@ -480,8 +470,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix `type: ignore` comment on `rowcount` to use correct mypy error code `attr-defined`.
 - Add proper type annotation for `settings` parameter in retention sweep endpoint.
 
-[unreleased]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.6.2...HEAD
-[2.6.2]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.6.1...v2.6.2
+[unreleased]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.6.1...HEAD
 [2.6.1]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.6.0...v2.6.1
 [2.6.0]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/vlantonov/ImageProcessingServiceDemo/compare/v2.4.0...v2.5.0
